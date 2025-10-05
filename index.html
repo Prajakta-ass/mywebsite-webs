@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prajakta’s Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="logo">Prajakta</h1>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Welcome to My Website</h2>
+      <p>This is a simple example website created with HTML and CSS.</p>
+      <a href="contact.html" class="btn">Contact Me</a>
+    </div>
+  </section>
+
+  <section class="about container">
+    <h3>About Me</h3>
+    <p>Hello! I’m Prajakta, and I’m learning how to build websites. 
+       This site is my small experiment to practice HTML and CSS.</p>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Prajakta’s Website</p>
+  </footer>
+
+  <script>
+    // Automatically update footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
